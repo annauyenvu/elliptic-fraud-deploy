@@ -1,0 +1,9 @@
+{
+  "feature_names": [
+    "tx_value",
+    "in_degree",
+    "out_degree",
+    "age_days"
+  ],
+  "notes": "If you fill feature_names with the exact ordered list from your Elliptic pipeline, node-mode inputs may omit ordering."
+}

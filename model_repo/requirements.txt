@@ -1,0 +1,9 @@
+torch==2.4.1
+numpy>=1.24
+pydantic>=2.8.0
+
+# Optional graph stack (uncomment and pin compatible wheels if you use GraphSAGE on the Endpoint runtime):
+# torch-geometric>=2.5.3
+# torch-scatter
+# torch-sparse
+# torch-cluster
